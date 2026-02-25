@@ -1,0 +1,12 @@
+print("Ecribe tu nombre completo:")
+nc = input()
+print("Escribe tu apellido completo:")
+ac = input()
+print("Edad hermano mayor:")
+emy1 = int(input())
+print("Edad hermano menor:")     
+emn2 = int(input())
+print()
+diferencia = emy1 - emn2
+print("Nombre completo: " + nc + " " + ac) 
+print("Diferencia de edad entre hermanos: " + str(diferencia) + " años")
